@@ -1,0 +1,802 @@
+[
+  {
+    "state": "AL",
+    "name": "Helen Keller",
+    "slug": "Statue_of_Helen_Keller",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bronze_statue_of_Helen_Keller_at_the_National_Statuary_Hall_Collection.webp/500px-Bronze_statue_of_Helen_Keller_at_the_National_Statuary_Hall_Collection.webp.png"
+  },
+  {
+    "state": "AL",
+    "name": "Joseph Wheeler",
+    "slug": "Statue_of_Joseph_Wheeler",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Wheeler_bronze_by_Berthold_Nebel.jpg"
+  },
+  {
+    "state": "AK",
+    "name": "Bob Bartlett",
+    "slug": "Statue_of_Bob_Bartlett",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bob_Bartlett_bronze.jpg"
+  },
+  {
+    "state": "AK",
+    "name": "Ernest Gruening",
+    "slug": "Statue_of_Ernest_Gruening",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Flickr_-_USCapitol_-_Ernest_Gruening_Statue.jpg/500px-Flickr_-_USCapitol_-_Ernest_Gruening_Statue.jpg"
+  },
+  {
+    "state": "AZ",
+    "name": "Barry Goldwater",
+    "slug": "Statue_of_Barry_Goldwater",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U.S._Capitol_Barry_Goldwater_Statue.jpg/500px-U.S._Capitol_Barry_Goldwater_Statue.jpg"
+  },
+  {
+    "state": "AZ",
+    "name": "Eusebio Kino",
+    "slug": "Statue_of_Eusebio_Kino",
+    "source": "images",
+    "filename": "File:Flickr - USCapitol - Eusebio Kino Statue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flickr_-_USCapitol_-_Eusebio_Kino_Statue.jpg/500px-Flickr_-_USCapitol_-_Eusebio_Kino_Statue.jpg"
+  },
+  {
+    "state": "AR",
+    "name": "Johnny Cash",
+    "slug": "Statue_of_Johnny_Cash",
+    "source": "none",
+    "filename": null,
+    "url": null
+  },
+  {
+    "state": "AR",
+    "name": "Daisy Bates",
+    "slug": "Statue_of_Daisy_Bates",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/U.S._Capitol_Daisy_Bates_Statue.jpg/500px-U.S._Capitol_Daisy_Bates_Statue.jpg"
+  },
+  {
+    "state": "CA",
+    "name": "Ronald Reagan",
+    "slug": "Statue_of_Ronald_Reagan_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/34/U.S._Capitol_Ronald_Wilson_Reagan_Statue.jpg"
+  },
+  {
+    "state": "CA",
+    "name": "Junípero Serra",
+    "slug": "Statue_of_Junípero_Serra_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/U.S._Capitol_Father_Junipero_Serra_Statue.jpg/500px-U.S._Capitol_Father_Junipero_Serra_Statue.jpg"
+  },
+  {
+    "state": "CO",
+    "name": "Florence R. Sabin",
+    "slug": "Statue_of_Florence_R._Sabin",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flickr_-_USCapitol_-_Florence_R._Sabin_Statue.jpg/500px-Flickr_-_USCapitol_-_Florence_R._Sabin_Statue.jpg"
+  },
+  {
+    "state": "CO",
+    "name": "Jack Swigert",
+    "slug": "Statue_of_Jack_Swigert",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/John_L._Swigert_Jr._Statue_%28United_States_Capitol%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "state": "CT",
+    "name": "Roger Sherman",
+    "slug": "Statue_of_Roger_Sherman",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/U.S._Capitol_Roger_Sherman_Statue.jpg/500px-U.S._Capitol_Roger_Sherman_Statue.jpg"
+  },
+  {
+    "state": "CT",
+    "name": "Jonathan Trumbull",
+    "slug": "Statue_of_Jonathan_Trumbull",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/U.S._Capitol_Jonathan_Trumbull_Statue.jpg/500px-U.S._Capitol_Jonathan_Trumbull_Statue.jpg"
+  },
+  {
+    "state": "DE",
+    "name": "John M. Clayton",
+    "slug": "Statue_of_John_M._Clayton",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Clayton_cvc_500h_1.jpg"
+  },
+  {
+    "state": "DE",
+    "name": "Caesar Rodney",
+    "slug": "Statue_of_Caesar_Rodney_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/U.S._Capitol_Caesar_Rodney_Statue.jpg/500px-U.S._Capitol_Caesar_Rodney_Statue.jpg"
+  },
+  {
+    "state": "FL",
+    "name": "John Gorrie",
+    "slug": "Statue_of_John_Gorrie",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/U.S._Capitol_John_Gorrie_Statue.jpg/500px-U.S._Capitol_John_Gorrie_Statue.jpg"
+  },
+  {
+    "state": "FL",
+    "name": "Mary McLeod Bethune",
+    "slug": "Statue_of_Mary_McLeod_Bethune_(U.S._Capitol)",
+    "source": "none",
+    "filename": null,
+    "url": null
+  },
+  {
+    "state": "GA",
+    "name": "Crawford Long",
+    "slug": "Statue_of_Crawford_Long",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/U.S._Capitol_Crawford_W._Long_Statue.jpg/500px-U.S._Capitol_Crawford_W._Long_Statue.jpg"
+  },
+  {
+    "state": "GA",
+    "name": "Alexander H. Stephens",
+    "slug": "Statue_of_Alexander_H._Stephens",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Flickr_-_USCapitol_-_Alexander_Hamilton_Stephens_Statue.jpg/500px-Flickr_-_USCapitol_-_Alexander_Hamilton_Stephens_Statue.jpg"
+  },
+  {
+    "state": "HI",
+    "name": "Father Damien",
+    "slug": "Statue_of_Father_Damien",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Father_Damien_statue_%2851871640602%29.jpg/500px-Father_Damien_statue_%2851871640602%29.jpg"
+  },
+  {
+    "state": "HI",
+    "name": "Kamehameha I",
+    "slug": "Statue_of_Kamehameha_I_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Flickr_-_USCapitol_-_Kamehameha_I_Statue.jpg/500px-Flickr_-_USCapitol_-_Kamehameha_I_Statue.jpg"
+  },
+  {
+    "state": "ID",
+    "name": "William Borah",
+    "slug": "Statue_of_William_Borah",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flickr_-_USCapitol_-_William_Edgar_Borah_Statue.jpg/500px-Flickr_-_USCapitol_-_William_Edgar_Borah_Statue.jpg"
+  },
+  {
+    "state": "ID",
+    "name": "George L. Shoup",
+    "slug": "Statue_of_George_L._Shoup",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/U.S._Capitol_George_Laird_Shoup_Statue.jpg/500px-U.S._Capitol_George_Laird_Shoup_Statue.jpg"
+  },
+  {
+    "state": "IL",
+    "name": "James Shields",
+    "slug": "Statue_of_James_Shields_(U.S._Capitol)",
+    "source": "images",
+    "filename": "File:Flickr - USCapitol - James Shields Statue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Flickr_-_USCapitol_-_James_Shields_Statue.jpg/500px-Flickr_-_USCapitol_-_James_Shields_Statue.jpg"
+  },
+  {
+    "state": "IL",
+    "name": "Frances Willard",
+    "slug": "Statue_of_Frances_Willard",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/U.S._Capitol_Frances_E._Willard_Statue.jpg/500px-U.S._Capitol_Frances_E._Willard_Statue.jpg"
+  },
+  {
+    "state": "IN",
+    "name": "Oliver P. Morton",
+    "slug": "Statue_of_Oliver_P._Morton",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/U.S._Capitol_Oliver_Hazard_Perry_Morton_Statue.jpg/500px-U.S._Capitol_Oliver_Hazard_Perry_Morton_Statue.jpg"
+  },
+  {
+    "state": "IN",
+    "name": "Lew Wallace",
+    "slug": "Statue_of_Lew_Wallace",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/U.S._Capitol_Lewis_Wallace_Statue.jpg/500px-U.S._Capitol_Lewis_Wallace_Statue.jpg"
+  },
+  {
+    "state": "IA",
+    "name": "Norman Borlaug",
+    "slug": "Statue_of_Norman_Borlaug",
+    "source": "images",
+    "filename": "File:Statue of Norman Borlaug.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Statue_of_Norman_Borlaug.jpg/500px-Statue_of_Norman_Borlaug.jpg"
+  },
+  {
+    "state": "IA",
+    "name": "Samuel J. Kirkwood",
+    "slug": "Statue_of_Samuel_J._Kirkwood",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/U.S._Capitol_Samuel_Jordan_Kirkwood_Statue.jpg/500px-U.S._Capitol_Samuel_Jordan_Kirkwood_Statue.jpg"
+  },
+  {
+    "state": "KS",
+    "name": "Dwight D. Eisenhower",
+    "slug": "Statue_of_Dwight_D._Eisenhower_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Statue_of_Dwight_D_Eisenhower_%28United_States_capitol%29.webp/500px-Statue_of_Dwight_D_Eisenhower_%28United_States_capitol%29.webp.png"
+  },
+  {
+    "state": "KS",
+    "name": "Amelia Earhart",
+    "slug": "Statue_of_Amelia_Earhart",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/07/U.S._Capitol_Amelia_Earhart_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "state": "KY",
+    "name": "Henry Clay",
+    "slug": "Statue_of_Henry_Clay_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/U.S._Capitol_Henry_Clay_Statue.jpg/500px-U.S._Capitol_Henry_Clay_Statue.jpg"
+  },
+  {
+    "state": "KY",
+    "name": "Ephraim McDowell",
+    "slug": "Statue_of_Ephraim_McDowell",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/U.S._Capitol_Ephraim_McDowell_Statue.jpg/500px-U.S._Capitol_Ephraim_McDowell_Statue.jpg"
+  },
+  {
+    "state": "LA",
+    "name": "Huey Long",
+    "slug": "Statue_of_Huey_Long",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/U.S._Capitol_Huey_Pierce_Long_Statue.jpg/500px-U.S._Capitol_Huey_Pierce_Long_Statue.jpg"
+  },
+  {
+    "state": "LA",
+    "name": "Edward Douglass White",
+    "slug": "Statue_of_Edward_Douglass_White",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Arthur_C_Morgan_bronze_of_Justice_Edward_Douglas_White.jpg"
+  },
+  {
+    "state": "ME",
+    "name": "Hannibal Hamlin",
+    "slug": "Statue_of_Hannibal_Hamlin",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/U.S._Capitol_Hannibal_Hamlin_Statue.jpg/500px-U.S._Capitol_Hannibal_Hamlin_Statue.jpg"
+  },
+  {
+    "state": "ME",
+    "name": "William King",
+    "slug": "Statue_of_William_King",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/U.S._Capitol_William_King_Statue.jpg/500px-U.S._Capitol_William_King_Statue.jpg"
+  },
+  {
+    "state": "MD",
+    "name": "Charles Carroll of Carrollton",
+    "slug": "Statue_of_Charles_Carroll",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/U.S._Capitol_Charles_Carroll_Statue.jpg/500px-U.S._Capitol_Charles_Carroll_Statue.jpg"
+  },
+  {
+    "state": "MD",
+    "name": "John Hanson",
+    "slug": "Statue_of_John_Hanson",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/U.S._Capitol_John_Hanson_Statue.jpg/500px-U.S._Capitol_John_Hanson_Statue.jpg"
+  },
+  {
+    "state": "MA",
+    "name": "Samuel Adams",
+    "slug": "Statue_of_Samuel_Adams",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Flickr_-_USCapitol_-_Samuel_Adams_Statue.jpg/500px-Flickr_-_USCapitol_-_Samuel_Adams_Statue.jpg"
+  },
+  {
+    "state": "MA",
+    "name": "John Winthrop",
+    "slug": "Statue_of_John_Winthrop_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/U.S._Capitol_John_Winthrop_Statue.jpg/500px-U.S._Capitol_John_Winthrop_Statue.jpg"
+  },
+  {
+    "state": "MI",
+    "name": "Lewis Cass",
+    "slug": "Statue_of_Lewis_Cass",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/U.S._Capitol_Lewis_Cass_Statue.jpg/500px-U.S._Capitol_Lewis_Cass_Statue.jpg"
+  },
+  {
+    "state": "MI",
+    "name": "Gerald Ford",
+    "slug": "Statue_of_Gerald_Ford",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/U.S._Capitol_Gerald_R._Ford_Jr._Statue.jpg/500px-U.S._Capitol_Gerald_R._Ford_Jr._Statue.jpg"
+  },
+  {
+    "state": "MN",
+    "name": "Henry Mower Rice",
+    "slug": "Statue_of_Henry_Mower_Rice",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/U.S._Capitol_Henry_Mower_Rice_Statue.jpg/500px-U.S._Capitol_Henry_Mower_Rice_Statue.jpg"
+  },
+  {
+    "state": "MN",
+    "name": "Maria Sanford",
+    "slug": "Statue_of_Maria_Sanford",
+    "source": "images",
+    "filename": "File:Flickr - USCapitol - Maria L. Sanford Statue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Flickr_-_USCapitol_-_Maria_L._Sanford_Statue.jpg/500px-Flickr_-_USCapitol_-_Maria_L._Sanford_Statue.jpg"
+  },
+  {
+    "state": "MS",
+    "name": "Jefferson Davis",
+    "slug": "Statue_of_Jefferson_Davis_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/U.S._Capitol_Jefferson_Davis_Statue.jpg/500px-U.S._Capitol_Jefferson_Davis_Statue.jpg"
+  },
+  {
+    "state": "MS",
+    "name": "James Z. George",
+    "slug": "Statue_of_James_Z._George",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/U.S._Capitol_James_Zachariah_George_Statue.jpg/500px-U.S._Capitol_James_Zachariah_George_Statue.jpg"
+  },
+  {
+    "state": "MO",
+    "name": "Harry S. Truman",
+    "slug": "Statue_of_Harry_S._Truman",
+    "source": "images",
+    "filename": "File:NYFreiheitsstatue2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NYFreiheitsstatue2.jpg"
+  },
+  {
+    "state": "MO",
+    "name": "Francis Preston Blair Jr.",
+    "slug": "Statue_of_Francis_Preston_Blair_Jr.",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/U.S._Capitol_Francis_Preston_Blair_Statue.jpg/500px-U.S._Capitol_Francis_Preston_Blair_Statue.jpg"
+  },
+  {
+    "state": "MT",
+    "name": "Jeannette Rankin",
+    "slug": "Statue_of_Jeannette_Rankin",
+    "source": "images",
+    "filename": "File:Flickr - USCapitol - Jeannette Rankin Statue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Flickr_-_USCapitol_-_Jeannette_Rankin_Statue.jpg/500px-Flickr_-_USCapitol_-_Jeannette_Rankin_Statue.jpg"
+  },
+  {
+    "state": "MT",
+    "name": "Charles Marion Russell",
+    "slug": "Statue_of_Charles_Marion_Russell",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/CMRussell.jpg"
+  },
+  {
+    "state": "NE",
+    "name": "Standing Bear",
+    "slug": "Statue_of_Standing_Bear",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Statue_Of_Chief_Standing_Bear.jpg/500px-Statue_Of_Chief_Standing_Bear.jpg"
+  },
+  {
+    "state": "NE",
+    "name": "Willa Cather",
+    "slug": "Statue_of_Willa_Cather",
+    "source": "images",
+    "filename": "File:NYFreiheitsstatue2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NYFreiheitsstatue2.jpg"
+  },
+  {
+    "state": "NV",
+    "name": "Pat McCarran",
+    "slug": "Statue_of_Pat_McCarran",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mccarran.jpg"
+  },
+  {
+    "state": "NV",
+    "name": "Sarah Winnemucca",
+    "slug": "Statue_of_Sarah_Winnemucca",
+    "source": "images",
+    "filename": "File:NYFreiheitsstatue2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/NYFreiheitsstatue2.jpg"
+  },
+  {
+    "state": "NH",
+    "name": "John Stark",
+    "slug": "Statue_of_John_Stark",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/U.S._Capitol_John_Stark_Statue.jpg/500px-U.S._Capitol_John_Stark_Statue.jpg"
+  },
+  {
+    "state": "NH",
+    "name": "Daniel Webster",
+    "slug": "Statue_of_Daniel_Webster_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/U.S._Capitol_Daniel_Webster_Statue.jpg/500px-U.S._Capitol_Daniel_Webster_Statue.jpg"
+  },
+  {
+    "state": "NJ",
+    "name": "Philip Kearny",
+    "slug": "Statue_of_Philip_Kearny",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Flickr_-_USCapitol_-_Philip_Kearny_Statue.jpg/500px-Flickr_-_USCapitol_-_Philip_Kearny_Statue.jpg"
+  },
+  {
+    "state": "NJ",
+    "name": "Richard Stockton",
+    "slug": "Statue_of_Richard_Stockton",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/U.S._Capitol_Richard_Stockton_Statue.jpg/500px-U.S._Capitol_Richard_Stockton_Statue.jpg"
+  },
+  {
+    "state": "NM",
+    "name": "Dennis Chávez",
+    "slug": "Statue_of_Dennis_Chávez",
+    "source": "images",
+    "filename": "File:Flickr - USCapitol - Dennis Chavez Statue.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Flickr_-_USCapitol_-_Dennis_Chavez_Statue.jpg/500px-Flickr_-_USCapitol_-_Dennis_Chavez_Statue.jpg"
+  },
+  {
+    "state": "NM",
+    "name": "Po'pay",
+    "slug": "Statue_of_Po'pay",
+    "source": "images",
+    "filename": "File:Dedication of Po'pay statue.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Dedication_of_Po%27pay_statue.jpeg/500px-Dedication_of_Po%27pay_statue.jpeg"
+  },
+  {
+    "state": "NY",
+    "name": "George Clinton",
+    "slug": "Statue_of_George_Clinton",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/U.S._Capitol_George_Clinton_Statue.jpg/500px-U.S._Capitol_George_Clinton_Statue.jpg"
+  },
+  {
+    "state": "NY",
+    "name": "Robert R. Livingston",
+    "slug": "Statue_of_Robert_R._Livingston",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/U.S._Capitol_Robert_R._Livingston_Statue.jpg/500px-U.S._Capitol_Robert_R._Livingston_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "state": "NC",
+    "name": "Billy Graham",
+    "slug": "Statue_of_Billy_Graham",
+    "source": "images",
+    "filename": "File:Billy Graham bw photo, April 11, 1966.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg/500px-Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg"
+  },
+  {
+    "state": "NC",
+    "name": "Zebulon Baird Vance",
+    "slug": "Statue_of_Zebulon_Baird_Vance",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/U.S._Capitol_Zebulon_Baird_Vance_Statue.jpg/500px-U.S._Capitol_Zebulon_Baird_Vance_Statue.jpg"
+  },
+  {
+    "state": "ND",
+    "name": "John Burke",
+    "slug": "Statue_of_John_Burke",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/John_burke.jpg"
+  },
+  {
+    "state": "ND",
+    "name": "Sakakawea",
+    "slug": "Statue_of_Sakakawea_(Crunelle)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Sakakawea-statue-bismarck-nd-2004.jpg/500px-Sakakawea-statue-bismarck-nd-2004.jpg"
+  },
+  {
+    "state": "OH",
+    "name": "Thomas Edison",
+    "slug": "Statue_of_Thomas_Edison",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/U.S._Capitol_Thomas_Edison_Statue.jpg/500px-U.S._Capitol_Thomas_Edison_Statue.jpg"
+  },
+  {
+    "state": "OH",
+    "name": "James A. Garfield",
+    "slug": "Statue_of_James_A._Garfield_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Flickr_-_USCapitol_-_James_A._Garfield_Statue.jpg/500px-Flickr_-_USCapitol_-_James_A._Garfield_Statue.jpg"
+  },
+  {
+    "state": "OK",
+    "name": "Will Rogers",
+    "slug": "Statue_of_Will_Rogers",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/U.S._Capitol_Will_Rogers_Statue.jpg/500px-U.S._Capitol_Will_Rogers_Statue.jpg"
+  },
+  {
+    "state": "OK",
+    "name": "Sequoyah",
+    "slug": "Statue_of_Sequoyah",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/U.S._Capitol_Sequoya_Statue.jpg/500px-U.S._Capitol_Sequoya_Statue.jpg"
+  },
+  {
+    "state": "OR",
+    "name": "Jason Lee",
+    "slug": "Statue_of_Jason_Lee",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Jason_Lee_Statue_%28Marion_County%2C_Oregon_scenic_images%29_%28marD0044b%29.jpg"
+  },
+  {
+    "state": "OR",
+    "name": "John McLoughlin",
+    "slug": "Statue_of_John_McLoughlin",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/U.S._Capitol_John_McLoughlin_Statue.jpg/500px-U.S._Capitol_John_McLoughlin_Statue.jpg"
+  },
+  {
+    "state": "PA",
+    "name": "Robert Fulton",
+    "slug": "Statue_of_Robert_Fulton",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Fultonnshc.jpg"
+  },
+  {
+    "state": "PA",
+    "name": "Peter Muhlenberg",
+    "slug": "Statue_of_Peter_Muhlenberg",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/U.S._Capitol_John_Peter_Gabriel_Muhlenberg_Statue.jpg/500px-U.S._Capitol_John_Peter_Gabriel_Muhlenberg_Statue.jpg"
+  },
+  {
+    "state": "RI",
+    "name": "Nathanael Greene",
+    "slug": "Statue_of_Nathanael_Greene_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/U.S._Capitol_Nathanael_Greene_Statue.jpg/500px-U.S._Capitol_Nathanael_Greene_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "state": "RI",
+    "name": "Roger Williams",
+    "slug": "Statue_of_Roger_Williams_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Flickr_-_USCapitol_-_Roger_Williams_Statue.jpg/500px-Flickr_-_USCapitol_-_Roger_Williams_Statue.jpg"
+  },
+  {
+    "state": "SC",
+    "name": "John C. Calhoun",
+    "slug": "Statue_of_John_C._Calhoun",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/U.S._Capitol_John_C._Calhoun_Statue.jpg/500px-U.S._Capitol_John_C._Calhoun_Statue.jpg"
+  },
+  {
+    "state": "SC",
+    "name": "Wade Hampton III",
+    "slug": "Statue_of_Wade_Hampton_III",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/U.S._Capitol_Wade_Hampton_Statue.jpg/500px-U.S._Capitol_Wade_Hampton_Statue.jpg"
+  },
+  {
+    "state": "SD",
+    "name": "William Henry Harrison Beadle",
+    "slug": "Statue_of_William_Henry_Harrison_Beadle",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/U.S._Capitol_William_Henry_Harrison_Beadle_Statue.jpg/500px-U.S._Capitol_William_Henry_Harrison_Beadle_Statue.jpg"
+  },
+  {
+    "state": "SD",
+    "name": "Joseph Ward",
+    "slug": "Statue_of_Joseph_Ward",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ward_cvc_500h_1.jpg"
+  },
+  {
+    "state": "TN",
+    "name": "Andrew Jackson",
+    "slug": "Statue_of_Andrew_Jackson_(U.S._Capitol)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flickr_-_USCapitol_-_Andrew_Jackson_Statue_%28cropped%29.jpg/500px-Flickr_-_USCapitol_-_Andrew_Jackson_Statue_%28cropped%29.jpg"
+  },
+  {
+    "state": "TN",
+    "name": "John Sevier",
+    "slug": "Statue_of_John_Sevier",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/U.S._Capitol_John_Sevier_Statue.jpg/500px-U.S._Capitol_John_Sevier_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "state": "TX",
+    "name": "Stephen F. Austin",
+    "slug": "Statue_of_Stephen_F._Austin",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Austin%2C_Texas_%282018%29_-_078.jpg/500px-Austin%2C_Texas_%282018%29_-_078.jpg"
+  },
+  {
+    "state": "TX",
+    "name": "Sam Houston",
+    "slug": "Statue_of_Sam_Houston_(Ney)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Austin%2C_Texas_%282018%29_-_068.jpg/500px-Austin%2C_Texas_%282018%29_-_068.jpg"
+  },
+  {
+    "state": "UT",
+    "name": "Martha Hughes Cannon",
+    "slug": "Statue_of_Martha_Hughes_Cannon",
+    "source": "none",
+    "filename": null,
+    "url": null
+  },
+  {
+    "state": "UT",
+    "name": "Brigham Young",
+    "slug": "Statue_of_Brigham_Young",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Young.jpg"
+  },
+  {
+    "state": "VT",
+    "name": "Ethan Allen",
+    "slug": "Statue_of_Ethan_Allen",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/U.S._Capitol_Ethan_Allen_Statue.jpg/500px-U.S._Capitol_Ethan_Allen_Statue.jpg"
+  },
+  {
+    "state": "VT",
+    "name": "Jacob Collamer",
+    "slug": "Statue_of_Jacob_Collamer",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flickr_-_USCapitol_-_Jacob_Collamer_Statue.jpg/500px-Flickr_-_USCapitol_-_Jacob_Collamer_Statue.jpg"
+  },
+  {
+    "state": "VA",
+    "name": "George Washington",
+    "slug": "Statue_of_George_Washington_(Houdon)",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jean-Antoine_Houdon%27s_George_Washington.jpg/500px-Jean-Antoine_Houdon%27s_George_Washington.jpg"
+  },
+  {
+    "state": "VA",
+    "name": "Barbara Rose Johns",
+    "slug": "Statue_of_Barbara_Rose_Johns",
+    "source": "images",
+    "filename": "File:David face.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/David_face.png"
+  },
+  {
+    "state": "WA",
+    "name": "Mother Joseph Pariseau",
+    "slug": "Statue_of_Mother_Joseph",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Mother_Joseph_statue_United_States_Capitol_side_view.jpg"
+  },
+  {
+    "state": "WA",
+    "name": "Marcus Whitman",
+    "slug": "Statue_of_Marcus_Whitman",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Flickr_-_USCapitol_-_Marcus_Whitman_Statue.jpg/500px-Flickr_-_USCapitol_-_Marcus_Whitman_Statue.jpg"
+  },
+  {
+    "state": "WV",
+    "name": "John E. Kenna",
+    "slug": "Statue_of_John_E._Kenna",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/U.S._Capitol_John_E._Kenna_Statue.jpg/500px-U.S._Capitol_John_E._Kenna_Statue.jpg"
+  },
+  {
+    "state": "WV",
+    "name": "Francis Harrison Pierpont",
+    "slug": "Statue_of_Francis_Harrison_Pierpont",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/U.S._Capitol_Francis_Harrison_Pierpont_Statue.jpg/500px-U.S._Capitol_Francis_Harrison_Pierpont_Statue.jpg"
+  },
+  {
+    "state": "WI",
+    "name": "Robert M. La Follette",
+    "slug": "Statue_of_Robert_M._La_Follette",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Flickr_-_USCapitol_-_Robert_M._La_Follette_Statue.jpg/500px-Flickr_-_USCapitol_-_Robert_M._La_Follette_Statue.jpg"
+  },
+  {
+    "state": "WI",
+    "name": "Jacques Marquette",
+    "slug": "Statue_of_Jacques_Marquette",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/U.S._Capitol_Jacques_Marquette_Statue.jpg/500px-U.S._Capitol_Jacques_Marquette_Statue.jpg"
+  },
+  {
+    "state": "WY",
+    "name": "Esther Hobart Morris",
+    "slug": "Statue_of_Esther_Hobart_Morris",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Flickr_-_USCapitol_-_Esther_Hobart_Morris_Statue.jpg/500px-Flickr_-_USCapitol_-_Esther_Hobart_Morris_Statue.jpg"
+  },
+  {
+    "state": "WY",
+    "name": "Washakie",
+    "slug": "Statue_of_Washakie",
+    "source": "summary",
+    "filename": null,
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/46/US_Capitol_Chief_Washakie_Statue.jpg"
+  }
+]

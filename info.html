@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Information — National Statuary Hall Collection</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">National Statuary Hall</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="map-categories.html">Map by Category</a>
+    <a href="map-age.html">Map by Age</a>
+    <a href="table.html">Table</a>
+    <a href="info.html" class="active">Information</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Information &amp; Notable Statues</h1>
+
+  <section class="info-section">
+    <h2>U.S. Presidents in the Collection <span style="font-weight:400; color:var(--ink-soft); font-size:18px;">(<span id="presidentCount"></span>)</span></h2>
+    <p style="margin-top:6px; color:var(--ink-soft);">
+      Seven U.S. Presidents are represented among the 100 statues. Each was contributed by his birth state
+      (Reagan being the exception — born in Illinois but representing California, where he served as governor).
+    </p>
+    <ul class="president-list" id="president-list"></ul>
+  </section>
+
+  <section class="info-section">
+    <h2>Confederates in the Collection <span style="font-weight:400; color:var(--ink-soft); font-size:18px;">(<span id="confederateCount"></span>)</span></h2>
+    <p style="margin-top:6px; color:var(--ink-soft);">
+      Seven figures who served the Confederate States of America are in the Collection. Most are
+      from former Confederate states; their statues have been subjects of ongoing public debate, and
+      several states have since petitioned to replace them.
+    </p>
+    <ul class="confederate-list" id="confederate-list"></ul>
+  </section>
+
+  <section class="info-section">
+    <h2>Notable Statues</h2>
+    <div class="notable-grid" id="notable-grid"></div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/statue-images.js"></script>
+<script src="js/wiki.js"></script>
+<script src="js/info.js"></script>
+</body>
+</html>

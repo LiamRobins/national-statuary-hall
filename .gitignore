@@ -1,0 +1,13 @@
+# Dependencies (puppeteer for the smoke test only)
+node_modules/
+
+# Test artifacts — screenshots are regenerated each run
+test/screenshots/
+
+# Claude Code local config
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log

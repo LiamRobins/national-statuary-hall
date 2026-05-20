@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Map by Age — National Statuary Hall Collection</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">National Statuary Hall</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="map-categories.html">Map by Category</a>
+    <a href="map-age.html" class="active">Map by Age</a>
+    <a href="table.html">Table</a>
+    <a href="info.html">Information</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Map by Age</h1>
+  <p class="subtitle">
+    Each state is colored by the birth year of each of its statues' subjects. Click any state to see who they are.
+  </p>
+
+  <div class="map-wrap">
+    <div id="mapHost"><div class="loading">Loading map</div></div>
+  </div>
+
+  <div class="legend" id="legend"></div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/statue-images.js"></script>
+<script src="js/us-states-svg.js"></script>
+<script src="js/wiki.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/map.js"></script>
+<script>
+  window.StatueMap.render(document.getElementById("mapHost"), "age")
+    .then(() => window.StatueMap.renderAgeLegend(document.getElementById("legend")))
+    .catch((err) => {
+      document.getElementById("mapHost").innerHTML =
+        '<p style="color:#a33">Could not load map: ' + err.message + "</p>";
+    });
+</script>
+</body>
+</html>

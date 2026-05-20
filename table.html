@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Table — National Statuary Hall Collection</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">National Statuary Hall</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="map-categories.html">Map by Category</a>
+    <a href="map-age.html">Map by Age</a>
+    <a href="table.html" class="active">Table</a>
+    <a href="info.html">Information</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>All 100 Statues</h1>
+  <p class="subtitle">Click any row to see photos and details for that state's pair.</p>
+
+  <div class="table-toolbar">
+    <input type="search" id="filterSearch" placeholder="Search name or state…" />
+    <select id="filterState"><option value="">All states</option></select>
+    <select id="filterCategory"><option value="">All categories</option></select>
+    <select id="filterFlag">
+      <option value="">All people</option>
+      <option value="president">U.S. Presidents only</option>
+      <option value="confederate">Confederates only</option>
+    </select>
+    <span style="margin-left:auto; color:var(--ink-soft); font-size:13px;"><span id="rowCount"></span> shown</span>
+  </div>
+
+  <table class="statues-table">
+    <thead>
+      <tr>
+        <th data-sort="stateName">State <span class="sort-arrow"></span></th>
+        <th data-sort="name">Name <span class="sort-arrow"></span></th>
+        <th data-sort="birthYear">Born <span class="sort-arrow"></span></th>
+        <th>Categories</th>
+        <th data-sort="president" class="center">Notes</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/statue-images.js"></script>
+<script src="js/wiki.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/table.js"></script>
+</body>
+</html>
